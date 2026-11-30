@@ -7,26 +7,26 @@ window.MEITUAN_DASHBOARD = {
     "adjustment": "none",
     "price_basis": "不复权",
     "volume_unit": "股",
-    "generated_at": "2026-11-28T03:08:39.130675+08:00",
-    "as_of": "2026-11-27",
-    "expected_session": "2026-11-27",
+    "generated_at": "2026-12-01T06:51:10.127968+08:00",
+    "as_of": "2026-11-30",
+    "expected_session": "2026-11-30",
     "confirmed_week": "2026-11-27",
-    "latest_week_complete": true,
-    "weekly_rows": 428,
+    "latest_week_complete": false,
+    "weekly_rows": 429,
     "daily_rows": 640,
-    "note": "以 2026-11-27 已收官周为准。当周已收官。"
+    "note": "以 2026-11-27 已收官周为准。当周K线尚未收官，仅作图展示，不参与周线判断。"
   },
   "quote": {
-    "date": "2026-11-27",
-    "open": 63.0,
-    "close": 67.85,
-    "high": 68.55,
-    "low": 62.85,
-    "volume": 59995795.0,
-    "previous_close": 62.7,
-    "change": 5.15,
-    "change_pct": 8.2137,
-    "source_timestamp": "2026/11/27 16:09:03"
+    "date": "2026-11-30",
+    "open": 69.5,
+    "close": 69.05,
+    "high": 69.9,
+    "low": 67.45,
+    "volume": 101067085.0,
+    "previous_close": 67.85,
+    "change": 1.2,
+    "change_pct": 1.7686,
+    "source_timestamp": "2026/11/30 16:08:22"
   },
   "technical": {
     "weekly": {
@@ -72,14 +72,6 @@ window.MEITUAN_DASHBOARD = {
   },
   "chart": {
     "weekly": [
-      {
-        "date": "2025-01-03",
-        "open": 155.9,
-        "close": 153.7,
-        "high": 156.6,
-        "low": 148.4,
-        "volume": 96342129.0
-      },
       {
         "date": "2025-01-10",
         "open": 153.8,
@@ -871,11 +863,18 @@ window.MEITUAN_DASHBOARD = {
         "high": 68.55,
         "low": 61.05,
         "volume": 307745798.0
+      },
+      {
+        "date": "2026-11-30",
+        "open": 69.5,
+        "close": 69.05,
+        "high": 69.9,
+        "low": 67.45,
+        "volume": 101067085.0
       }
     ],
     "indicators": {
       "ma5": [
-        158.4,
         153.94,
         150.98,
         149.26,
@@ -974,10 +973,10 @@ window.MEITUAN_DASHBOARD = {
         74.17,
         73.83,
         71.99,
-        71.23
+        71.23,
+        70.72
       ],
       "ma10": [
-        167.68,
         162.93,
         158.53,
         156.57,
@@ -1076,10 +1075,10 @@ window.MEITUAN_DASHBOARD = {
         74.275,
         73.08,
         72.22,
-        71.685
+        71.685,
+        71.425
       ],
       "ma20": [
-        161.135,
         162.765,
         164.245,
         165.78,
@@ -1178,10 +1177,10 @@ window.MEITUAN_DASHBOARD = {
         78.1025,
         78.38,
         78.125,
-        77.5825
+        77.5825,
+        76.8525
       ],
       "ma30": [
-        144.953333,
         145.8,
         146.853333,
         148.15,
@@ -1280,10 +1279,10 @@ window.MEITUAN_DASHBOARD = {
         78.848333,
         78.291667,
         77.76,
-        77.246667
+        77.246667,
+        76.746667
       ],
       "ma60": [
-        118.568333,
         119.115,
         119.76,
         120.795,
@@ -1382,10 +1381,10 @@ window.MEITUAN_DASHBOARD = {
         86.7275,
         86.119167,
         85.550833,
-        84.913333
+        84.913333,
+        84.369167
       ],
       "dif": [
-        9.922867,
         7.452809,
         6.046892,
         5.051978,
@@ -1484,10 +1483,10 @@ window.MEITUAN_DASHBOARD = {
         -2.945838,
         -3.216642,
         -3.655402,
-        -3.84981
+        -3.84981,
+        -3.862525
       ],
       "dea": [
-        14.367612,
         12.984652,
         11.5971,
         10.288075,
@@ -1586,10 +1585,10 @@ window.MEITUAN_DASHBOARD = {
         -3.155441,
         -3.167681,
         -3.265225,
-        -3.382142
+        -3.382142,
+        -3.478219
       ],
       "hist": [
-        -8.889491,
         -11.063685,
         -11.100416,
         -10.472195,
@@ -1688,7 +1687,8 @@ window.MEITUAN_DASHBOARD = {
         0.419205,
         -0.097923,
         -0.780353,
-        -0.935335
+        -0.935335,
+        -0.768612
       ]
     }
   },
@@ -1770,7 +1770,7 @@ window.MEITUAN_DASHBOARD = {
   },
   "audit": {
     "status": "passed",
-    "daily_weekly_matched": 135,
+    "daily_weekly_matched": 136,
     "quote_fields_matched": [
       "日期",
       "开盘",
@@ -1784,22 +1784,22 @@ window.MEITUAN_DASHBOARD = {
       {
         "name": "tencent_day.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,day,,,640,",
-        "sha256": "ed79463939137558b68f0c022b32bec0e1e0288d290b507d65a20fd72ceb01aa"
+        "sha256": "763610fa795797e56268b798a9b27135eb77d44bf52bdd51a4979955f4536b85"
       },
       {
         "name": "tencent_week.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,week,,,800,",
-        "sha256": "67f9efe96a6ea46cb4fca92ef43cc9552bb1c96b35b897844f17d2c0961b8025"
+        "sha256": "7480bf2454f4d3a95132ec353d62e1b54382395106e6743533d45e48c94f9e08"
       },
       {
         "name": "tencent_quote.txt",
         "url": "https://qt.gtimg.cn/q=hk03690",
-        "sha256": "c0b3ba0c607eb76a566bd95787e0bd2befbc9eb6afee25827780b13dd1ec454b"
+        "sha256": "c7997dff8dcb7e981a9cc8959e6029e9de3dd98ff22ec144792ce7afee178610"
       },
       {
         "name": "sina_quote.txt",
         "url": "https://hq.sinajs.cn/list=rt_hk03690",
-        "sha256": "a31f9bd825a545b18a7e208e429f8777523e315dbfc80ef2ed2f15ff7aa8cb72"
+        "sha256": "995bc078fa0025bad7ee91b94ded01059ca06802dbe0702920143ddcf1f2a4d7"
       }
     ],
     "limitations": [
