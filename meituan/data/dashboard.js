@@ -7,9 +7,9 @@ window.MEITUAN_DASHBOARD = {
     "adjustment": "none",
     "price_basis": "不复权",
     "volume_unit": "股",
-    "generated_at": "2026-12-01T06:51:10.127968+08:00",
-    "as_of": "2026-11-30",
-    "expected_session": "2026-11-30",
+    "generated_at": "2026-12-03T19:57:52.660112+08:00",
+    "as_of": "2026-12-03",
+    "expected_session": "2026-12-03",
     "confirmed_week": "2026-11-27",
     "latest_week_complete": false,
     "weekly_rows": 429,
@@ -17,16 +17,16 @@ window.MEITUAN_DASHBOARD = {
     "note": "以 2026-11-27 已收官周为准。当周K线尚未收官，仅作图展示，不参与周线判断。"
   },
   "quote": {
-    "date": "2026-11-30",
-    "open": 69.5,
-    "close": 69.05,
-    "high": 69.9,
-    "low": 67.45,
-    "volume": 101067085.0,
-    "previous_close": 67.85,
-    "change": 1.2,
-    "change_pct": 1.7686,
-    "source_timestamp": "2026/11/30 16:08:22"
+    "date": "2026-12-03",
+    "open": 66.5,
+    "close": 64.95,
+    "high": 66.95,
+    "low": 64.25,
+    "volume": 28214233.0,
+    "previous_close": 66.5,
+    "change": -1.55,
+    "change_pct": -2.3308,
+    "source_timestamp": "2026/12/03 16:08:27"
   },
   "technical": {
     "weekly": {
@@ -865,12 +865,12 @@ window.MEITUAN_DASHBOARD = {
         "volume": 307745798.0
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "open": 69.5,
-        "close": 69.05,
+        "close": 64.95,
         "high": 69.9,
-        "low": 67.45,
-        "volume": 101067085.0
+        "low": 64.1,
+        "volume": 222045686.0
       }
     ],
     "indicators": {
@@ -974,7 +974,7 @@ window.MEITUAN_DASHBOARD = {
         73.83,
         71.99,
         71.23,
-        70.72
+        69.9
       ],
       "ma10": [
         162.93,
@@ -1076,7 +1076,7 @@ window.MEITUAN_DASHBOARD = {
         73.08,
         72.22,
         71.685,
-        71.425
+        71.015
       ],
       "ma20": [
         162.765,
@@ -1178,7 +1178,7 @@ window.MEITUAN_DASHBOARD = {
         78.38,
         78.125,
         77.5825,
-        76.8525
+        76.6475
       ],
       "ma30": [
         145.8,
@@ -1280,7 +1280,7 @@ window.MEITUAN_DASHBOARD = {
         78.291667,
         77.76,
         77.246667,
-        76.746667
+        76.61
       ],
       "ma60": [
         119.115,
@@ -1382,7 +1382,7 @@ window.MEITUAN_DASHBOARD = {
         86.119167,
         85.550833,
         84.913333,
-        84.369167
+        84.300833
       ],
       "dif": [
         7.452809,
@@ -1484,7 +1484,7 @@ window.MEITUAN_DASHBOARD = {
         -3.216642,
         -3.655402,
         -3.84981,
-        -3.862525
+        -4.18959
       ],
       "dea": [
         12.984652,
@@ -1586,7 +1586,7 @@ window.MEITUAN_DASHBOARD = {
         -3.167681,
         -3.265225,
         -3.382142,
-        -3.478219
+        -3.543632
       ],
       "hist": [
         -11.063685,
@@ -1688,7 +1688,7 @@ window.MEITUAN_DASHBOARD = {
         -0.097923,
         -0.780353,
         -0.935335,
-        -0.768612
+        -1.291917
       ]
     }
   },
@@ -1770,7 +1770,7 @@ window.MEITUAN_DASHBOARD = {
   },
   "audit": {
     "status": "passed",
-    "daily_weekly_matched": 136,
+    "daily_weekly_matched": 135,
     "quote_fields_matched": [
       "日期",
       "开盘",
@@ -1784,22 +1784,22 @@ window.MEITUAN_DASHBOARD = {
       {
         "name": "tencent_day.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,day,,,640,",
-        "sha256": "763610fa795797e56268b798a9b27135eb77d44bf52bdd51a4979955f4536b85"
+        "sha256": "f0e6854ef676f51dcc2fc789984bec07e075ce2d13c0b817006d19e64cf2d4fe"
       },
       {
         "name": "tencent_week.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,week,,,800,",
-        "sha256": "7480bf2454f4d3a95132ec353d62e1b54382395106e6743533d45e48c94f9e08"
+        "sha256": "2dc82177aba0f76402b4c61cee4cb0bbf1fe7c70b0483c32af26bcedc49dc45a"
       },
       {
         "name": "tencent_quote.txt",
         "url": "https://qt.gtimg.cn/q=hk03690",
-        "sha256": "c7997dff8dcb7e981a9cc8959e6029e9de3dd98ff22ec144792ce7afee178610"
+        "sha256": "43d54881a90d5f73567f8c80c99158f1816dfa328926a3bf281f50ac709dae19"
       },
       {
         "name": "sina_quote.txt",
         "url": "https://hq.sinajs.cn/list=rt_hk03690",
-        "sha256": "995bc078fa0025bad7ee91b94ded01059ca06802dbe0702920143ddcf1f2a4d7"
+        "sha256": "f3f5de9945e316f3cc7e05a67ddf745f4d28efc2dc5aa2ad144f4eaba29cdfb8"
       }
     ],
     "limitations": [
