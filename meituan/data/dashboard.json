@@ -7,9 +7,9 @@
     "adjustment": "none",
     "price_basis": "不复权",
     "volume_unit": "股",
-    "generated_at": "2026-12-08T07:11:43.284380+08:00",
-    "as_of": "2026-12-07",
-    "expected_session": "2026-12-07",
+    "generated_at": "2026-12-09T05:31:35.840023+08:00",
+    "as_of": "2026-12-08",
+    "expected_session": "2026-12-08",
     "confirmed_week": "2026-12-04",
     "latest_week_complete": false,
     "weekly_rows": 430,
@@ -17,16 +17,16 @@
     "note": "以 2026-12-04 已收官周为准。当周K线尚未收官，仅作图展示，不参与周线判断。"
   },
   "quote": {
-    "date": "2026-12-07",
-    "open": 63.95,
-    "close": 66.05,
-    "high": 67.4,
-    "low": 63.25,
-    "volume": 43318556.0,
-    "previous_close": 63.95,
-    "change": 2.1,
-    "change_pct": 3.2838,
-    "source_timestamp": "2026/12/07 16:08:13"
+    "date": "2026-12-08",
+    "open": 66.8,
+    "close": 67.8,
+    "high": 68.1,
+    "low": 65.85,
+    "volume": 33839467.0,
+    "previous_close": 66.05,
+    "change": 1.75,
+    "change_pct": 2.6495,
+    "source_timestamp": "2026/12/08 16:08:17"
   },
   "technical": {
     "weekly": {
@@ -865,12 +865,12 @@
         "volume": 274232959.0
       },
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "open": 63.95,
-        "close": 66.05,
-        "high": 67.4,
+        "close": 67.8,
+        "high": 68.1,
         "low": 63.25,
-        "volume": 43318556.0
+        "volume": 77158023.0
       }
     ],
     "indicators": {
@@ -974,7 +974,7 @@
         71.99,
         71.23,
         69.7,
-        66.83
+        67.18
       ],
       "ma10": [
         158.53,
@@ -1076,7 +1076,7 @@
         72.22,
         71.685,
         70.915,
-        70.5
+        70.675
       ],
       "ma20": [
         164.245,
@@ -1178,7 +1178,7 @@
         78.125,
         77.5825,
         76.5975,
-        75.565
+        75.6525
       ],
       "ma30": [
         146.853333,
@@ -1280,7 +1280,7 @@
         77.76,
         77.246667,
         76.576667,
-        76.021667
+        76.08
       ],
       "ma60": [
         119.76,
@@ -1382,7 +1382,7 @@
         85.550833,
         84.913333,
         84.284167,
-        83.81
+        83.839167
       ],
       "dif": [
         6.046892,
@@ -1484,7 +1484,7 @@
         -3.655402,
         -3.84981,
         -4.269362,
-        -4.381896
+        -4.242295
       ],
       "dea": [
         11.5971,
@@ -1586,7 +1586,7 @@
         -3.265225,
         -3.382142,
         -3.559586,
-        -3.724048
+        -3.696128
       ],
       "hist": [
         -11.100416,
@@ -1688,7 +1688,7 @@
         -0.780353,
         -0.935335,
         -1.419552,
-        -1.315697
+        -1.092335
       ]
     }
   },
@@ -1770,7 +1770,7 @@
   },
   "audit": {
     "status": "passed",
-    "daily_weekly_matched": 136,
+    "daily_weekly_matched": 135,
     "quote_fields_matched": [
       "日期",
       "开盘",
@@ -1784,22 +1784,22 @@
       {
         "name": "tencent_day.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,day,,,640,",
-        "sha256": "0389e60abfa60e034d14704a71bdfa390237e027ef6dca7e6cf12b645f68309c"
+        "sha256": "acc0ece9e6a8af9028a2fa9cb195d4b439b9362a8809c9142405efa239c68405"
       },
       {
         "name": "tencent_week.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,week,,,800,",
-        "sha256": "7fd303d6dc8e026b3f87668ddf3622bc9b30421e6ba5eaf535cb9c06ca2c7e43"
+        "sha256": "77c05f9cf38ea570c2a0a5e853f3aa356a00e1e9f3c0fd6e761cbeda92ca0ccf"
       },
       {
         "name": "tencent_quote.txt",
         "url": "https://qt.gtimg.cn/q=hk03690",
-        "sha256": "d74a03011085b7143dd635611277a5ed6beb15ea0f35de8ab0a4c1349c5c3627"
+        "sha256": "16105fa47b11f31768247395b1b48d1840323bc0dde0e2bd024a29446b8f71e5"
       },
       {
         "name": "sina_quote.txt",
         "url": "https://hq.sinajs.cn/list=rt_hk03690",
-        "sha256": "6cd4bc15928f7e0bfe417046692cdcd1b20f16af69b0ddb7e8a4eae96f56640f"
+        "sha256": "6095a9af006190afd0a063c3315372e8ad77fc0b3aae01768eebd7bf67bb52a2"
       }
     ],
     "limitations": [
