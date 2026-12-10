@@ -7,9 +7,9 @@ window.MEITUAN_DASHBOARD = {
     "adjustment": "none",
     "price_basis": "不复权",
     "volume_unit": "股",
-    "generated_at": "2026-12-09T05:31:35.840023+08:00",
-    "as_of": "2026-12-08",
-    "expected_session": "2026-12-08",
+    "generated_at": "2026-12-10T08:18:34.965307+08:00",
+    "as_of": "2026-12-09",
+    "expected_session": "2026-12-09",
     "confirmed_week": "2026-12-04",
     "latest_week_complete": false,
     "weekly_rows": 430,
@@ -17,16 +17,16 @@ window.MEITUAN_DASHBOARD = {
     "note": "以 2026-12-04 已收官周为准。当周K线尚未收官，仅作图展示，不参与周线判断。"
   },
   "quote": {
-    "date": "2026-12-08",
-    "open": 66.8,
-    "close": 67.8,
-    "high": 68.1,
-    "low": 65.85,
-    "volume": 33839467.0,
-    "previous_close": 66.05,
-    "change": 1.75,
-    "change_pct": 2.6495,
-    "source_timestamp": "2026/12/08 16:08:17"
+    "date": "2026-12-09",
+    "open": 67.0,
+    "close": 67.2,
+    "high": 67.6,
+    "low": 66.1,
+    "volume": 20892985.0,
+    "previous_close": 67.8,
+    "change": -0.6,
+    "change_pct": -0.885,
+    "source_timestamp": "2026/12/09 16:08:43"
   },
   "technical": {
     "weekly": {
@@ -865,12 +865,12 @@ window.MEITUAN_DASHBOARD = {
         "volume": 274232959.0
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "open": 63.95,
-        "close": 67.8,
+        "close": 67.2,
         "high": 68.1,
         "low": 63.25,
-        "volume": 77158023.0
+        "volume": 98051008.0
       }
     ],
     "indicators": {
@@ -974,7 +974,7 @@ window.MEITUAN_DASHBOARD = {
         71.99,
         71.23,
         69.7,
-        67.18
+        67.06
       ],
       "ma10": [
         158.53,
@@ -1076,7 +1076,7 @@ window.MEITUAN_DASHBOARD = {
         72.22,
         71.685,
         70.915,
-        70.675
+        70.615
       ],
       "ma20": [
         164.245,
@@ -1178,7 +1178,7 @@ window.MEITUAN_DASHBOARD = {
         78.125,
         77.5825,
         76.5975,
-        75.6525
+        75.6225
       ],
       "ma30": [
         146.853333,
@@ -1280,7 +1280,7 @@ window.MEITUAN_DASHBOARD = {
         77.76,
         77.246667,
         76.576667,
-        76.08
+        76.06
       ],
       "ma60": [
         119.76,
@@ -1382,7 +1382,7 @@ window.MEITUAN_DASHBOARD = {
         85.550833,
         84.913333,
         84.284167,
-        83.839167
+        83.829167
       ],
       "dif": [
         6.046892,
@@ -1484,7 +1484,7 @@ window.MEITUAN_DASHBOARD = {
         -3.655402,
         -3.84981,
         -4.269362,
-        -4.242295
+        -4.290159
       ],
       "dea": [
         11.5971,
@@ -1586,7 +1586,7 @@ window.MEITUAN_DASHBOARD = {
         -3.265225,
         -3.382142,
         -3.559586,
-        -3.696128
+        -3.705701
       ],
       "hist": [
         -11.100416,
@@ -1688,7 +1688,7 @@ window.MEITUAN_DASHBOARD = {
         -0.780353,
         -0.935335,
         -1.419552,
-        -1.092335
+        -1.168916
       ]
     }
   },
@@ -1784,22 +1784,22 @@ window.MEITUAN_DASHBOARD = {
       {
         "name": "tencent_day.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,day,,,640,",
-        "sha256": "acc0ece9e6a8af9028a2fa9cb195d4b439b9362a8809c9142405efa239c68405"
+        "sha256": "f5c35938df40655d63ed27ac3af95e6a78ec68ce2c9e17aefc467c8edac57733"
       },
       {
         "name": "tencent_week.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,week,,,800,",
-        "sha256": "77c05f9cf38ea570c2a0a5e853f3aa356a00e1e9f3c0fd6e761cbeda92ca0ccf"
+        "sha256": "bb7ec01ded3253dc35bf32926e9ca58424302a806d71d496ff4cefb7a68bf3cb"
       },
       {
         "name": "tencent_quote.txt",
         "url": "https://qt.gtimg.cn/q=hk03690",
-        "sha256": "16105fa47b11f31768247395b1b48d1840323bc0dde0e2bd024a29446b8f71e5"
+        "sha256": "ff84d5bfd733a8870a03b54fb134b2ce3a103b6342a1f19f3e68d6b48590c113"
       },
       {
         "name": "sina_quote.txt",
         "url": "https://hq.sinajs.cn/list=rt_hk03690",
-        "sha256": "6095a9af006190afd0a063c3315372e8ad77fc0b3aae01768eebd7bf67bb52a2"
+        "sha256": "c1b9475a013765c2bd5214a07a4101ffe48a09d1061304d7ae7de6c54567460d"
       }
     ],
     "limitations": [
