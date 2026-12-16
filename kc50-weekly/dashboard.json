@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "kc50-weekly-v1.3",
-    "generated_at": "2026-12-16T03:55:27+00:00",
-    "data_as_of": "2026-12-15",
+    "generated_at": "2026-12-16T19:06:56+00:00",
+    "data_as_of": "2026-12-16",
     "last_completed_week": "2026-12-11",
     "current_week_is_partial": true,
     "index_refreshed": true,
@@ -12,7 +12,7 @@
   "instrument": {
     "index_name": "上证科创板50成份指数",
     "index_code": "000688",
-    "index_latest_close": 1343.8
+    "index_latest_close": 1343.79
   },
   "signal": {
     "state": "WAIT",
@@ -63,17 +63,17 @@
     "max_annual_actions": 6
   },
   "backtest": {
-    "period": "2020-01-01 ~ 2026-12-15",
+    "period": "2020-01-01 ~ 2026-12-16",
     "method": "完整周收盘产生信号、下一交易日开盘成交；双边各计10bp摩擦；12%保护止损按日内触价或开盘跳空成交；周线MA5拐头前周收盘跌破成本2%则下一交易日开盘离场；浮盈达到30%后改用15%周线收盘移动止盈。",
     "full": {
       "total_return_pct": 290.49,
-      "cagr_pct": 21.65,
+      "cagr_pct": 21.64,
       "max_drawdown_pct": 17.98,
       "win_rate_pct": 63.6,
       "trade_count": 11,
       "avg_trade_pct": 14.75,
       "profit_factor": 10.84,
-      "exposure_pct": 43.0,
+      "exposure_pct": 42.9,
       "max_actions_in_year": 5,
       "annual_actions": {
         "2020": 2,
@@ -529,7 +529,7 @@
           "equity": 3.9049
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "equity": 3.9049
         }
       ]
@@ -1062,11 +1062,11 @@
       "ma20": 1474.51
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "open": 1354.92,
-      "high": 1355.63,
+      "high": 1373.23,
       "low": 1316.9,
-      "close": 1343.8,
+      "close": 1343.79,
       "ma5": null,
       "ma10": null,
       "ma20": null
