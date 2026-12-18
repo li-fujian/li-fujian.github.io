@@ -7,59 +7,58 @@ window.MEITUAN_DASHBOARD = {
     "adjustment": "none",
     "price_basis": "不复权",
     "volume_unit": "股",
-    "generated_at": "2026-12-17T23:59:32.876868+08:00",
-    "as_of": "2026-12-17",
-    "expected_session": "2026-12-17",
-    "confirmed_week": "2026-12-11",
-    "latest_week_complete": false,
+    "generated_at": "2026-12-18T23:54:57.973664+08:00",
+    "as_of": "2026-12-18",
+    "expected_session": "2026-12-18",
+    "confirmed_week": "2026-12-18",
+    "latest_week_complete": true,
     "weekly_rows": 431,
     "daily_rows": 640,
-    "note": "以 2026-12-11 已收官周为准。当周K线尚未收官，仅作图展示，不参与周线判断。"
+    "note": "以 2026-12-18 已收官周为准。当周已收官。"
   },
   "quote": {
-    "date": "2026-12-17",
-    "open": 68.3,
-    "close": 68.05,
-    "high": 69.2,
-    "low": 67.7,
-    "volume": 19834824.0,
-    "previous_close": 68.95,
-    "change": -0.9,
-    "change_pct": -1.3053,
-    "source_timestamp": "2026/12/17 16:09:16"
+    "date": "2026-12-18",
+    "open": 68.0,
+    "close": 67.35,
+    "high": 68.85,
+    "low": 66.5,
+    "volume": 36955021.0,
+    "previous_close": 68.05,
+    "change": -0.7,
+    "change_pct": -1.0287,
+    "source_timestamp": "2026/12/18 16:08:48"
   },
   "technical": {
     "weekly": {
-      "date": "2026-12-11",
-      "open": 63.95,
-      "close": 71.9,
-      "high": 72.15,
-      "low": 63.25,
-      "volume": 193815429.0
+      "date": "2026-12-18",
+      "open": 72.85,
+      "close": 67.35,
+      "high": 73.4,
+      "low": 66.5,
+      "volume": 152013376.0
     },
-    "ma5": 68.0,
-    "ma10": 71.085,
-    "ma20": 75.8575,
-    "ma30": 76.216667,
-    "ma60": 83.9075,
-    "dif": -3.91523,
-    "dea": -3.630715,
-    "hist": -0.56903,
-    "above": [
-      "5",
-      "10"
-    ],
+    "ma5": 67.51,
+    "ma10": 70.67,
+    "ma20": 74.6,
+    "ma30": 75.75,
+    "ma60": 83.353333,
+    "dif": -3.956121,
+    "dea": -3.695796,
+    "hist": -0.520649,
+    "above": [],
     "below": [
+      "5",
+      "10",
       "20",
       "30",
       "60"
     ],
-    "weekly_change_pct": 12.4316,
-    "trend": "周线均线位置分化",
+    "weekly_change_pct": -6.3282,
+    "trend": "周线偏弱，低于全部观察均线",
     "macd": "DIF 低于 DEA；负柱绝对值较上周收缩",
     "week_sessions": 5,
-    "volume_vs_prior20": 1.0393,
-    "daily_volume_vs_prior20weeks": 1.0185,
+    "volume_vs_prior20": 0.824,
+    "daily_volume_vs_prior20weeks": 0.8075,
     "prior20_high": 96.45,
     "prior20_low": 61.05,
     "legacy_failure": {
@@ -866,12 +865,12 @@ window.MEITUAN_DASHBOARD = {
         "volume": 193815429.0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "open": 72.85,
-        "close": 68.05,
+        "close": 67.35,
         "high": 73.4,
-        "low": 67.15,
-        "volume": 115058355.0
+        "low": 66.5,
+        "volume": 152013376.0
       }
     ],
     "indicators": {
@@ -975,7 +974,7 @@ window.MEITUAN_DASHBOARD = {
         71.23,
         69.7,
         68.0,
-        67.65
+        67.51
       ],
       "ma10": [
         156.57,
@@ -1077,7 +1076,7 @@ window.MEITUAN_DASHBOARD = {
         71.685,
         70.915,
         71.085,
-        70.74
+        70.67
       ],
       "ma20": [
         165.78,
@@ -1179,7 +1178,7 @@ window.MEITUAN_DASHBOARD = {
         77.5825,
         76.5975,
         75.8575,
-        74.635
+        74.6
       ],
       "ma30": [
         148.15,
@@ -1281,7 +1280,7 @@ window.MEITUAN_DASHBOARD = {
         77.246667,
         76.576667,
         76.216667,
-        75.773333
+        75.75
       ],
       "ma60": [
         120.795,
@@ -1383,7 +1382,7 @@ window.MEITUAN_DASHBOARD = {
         84.913333,
         84.284167,
         83.9075,
-        83.365
+        83.353333
       ],
       "dif": [
         5.051978,
@@ -1485,7 +1484,7 @@ window.MEITUAN_DASHBOARD = {
         -3.84981,
         -4.269362,
         -3.91523,
-        -3.90028
+        -3.956121
       ],
       "dea": [
         10.288075,
@@ -1587,7 +1586,7 @@ window.MEITUAN_DASHBOARD = {
         -3.382142,
         -3.559586,
         -3.630715,
-        -3.684628
+        -3.695796
       ],
       "hist": [
         -10.472195,
@@ -1689,7 +1688,7 @@ window.MEITUAN_DASHBOARD = {
         -0.935335,
         -1.419552,
         -0.56903,
-        -0.431304
+        -0.520649
       ]
     }
   },
@@ -1785,22 +1784,22 @@ window.MEITUAN_DASHBOARD = {
       {
         "name": "tencent_day.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,day,,,640,",
-        "sha256": "8f9ade089cc6c1649070e4dc1d352e747b8a91a0a32a4e9e9964fa4e988fd5e2"
+        "sha256": "a8fabaf11a2cf4568d7c3b9c5e32a316a5c28bbe120588abf0a0fecebdc9dd61"
       },
       {
         "name": "tencent_week.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,week,,,800,",
-        "sha256": "6cfeb945d23066ff14bbe59239bb380473b1b4787b2fc2d553356740321e47cd"
+        "sha256": "9978e303843fcaeed56d92dee42c65aa59ecc8eb89b30eda860ce3042a507c57"
       },
       {
         "name": "tencent_quote.txt",
         "url": "https://qt.gtimg.cn/q=hk03690",
-        "sha256": "c56df3c4fc43022305b18a6d37c8450ffec57f7ece6003b52d7e27933c881da1"
+        "sha256": "46ed367177c6981b79fbfeb9eb58608f5effce30d0940adef38d032b6b45aa8e"
       },
       {
         "name": "sina_quote.txt",
         "url": "https://hq.sinajs.cn/list=rt_hk03690",
-        "sha256": "966d3386b1ad587f83c37c04dc2fe856da7083ff8849b20e825248dad59accde"
+        "sha256": "54d4e0a1d4aff1bfe63016e06b016d6b6b851f7fa1fb8c3da589818a41f6ce0a"
       }
     ],
     "limitations": [
