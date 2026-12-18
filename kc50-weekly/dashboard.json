@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "kc50-weekly-v1.3",
-    "generated_at": "2026-12-17T15:21:21+00:00",
-    "data_as_of": "2026-12-17",
-    "last_completed_week": "2026-12-11",
-    "current_week_is_partial": true,
+    "generated_at": "2026-12-18T15:17:55+00:00",
+    "data_as_of": "2026-12-18",
+    "last_completed_week": "2026-12-18",
+    "current_week_is_partial": false,
     "index_refreshed": true,
     "source": "腾讯行情接口（前复权日线）；规则与回测脚本可本地复算",
     "disclaimer": "历史回测不代表未来收益；极端跳空可能使实际亏损超过保护线。"
@@ -12,19 +12,19 @@
   "instrument": {
     "index_name": "上证科创板50成份指数",
     "index_code": "000688",
-    "index_latest_close": 1340.12
+    "index_latest_close": 1343.9
   },
   "signal": {
     "state": "WAIT",
     "title": "空仓等待",
     "summary": "买点条件未全部满足；没有信号就不操作。",
-    "as_of": "2026-12-11",
-    "index_close": 1347.97,
+    "as_of": "2026-12-18",
+    "index_close": 1343.9,
     "j_recent": [
-      20.2,
       40.4,
       60.8,
-      72.9
+      72.9,
+      76.2
     ],
     "conditions": [
       {
@@ -47,7 +47,7 @@
     "peak_weekly_close": null,
     "runner_exit_level": null,
     "model_position": null,
-    "planned_stop_index": 1186.21,
+    "planned_stop_index": 1182.63,
     "actions_this_year": 5,
     "actions_remaining": 1
   },
@@ -63,11 +63,11 @@
     "max_annual_actions": 6
   },
   "backtest": {
-    "period": "2020-01-01 ~ 2026-12-17",
+    "period": "2020-01-01 ~ 2026-12-18",
     "method": "完整周收盘产生信号、下一交易日开盘成交；双边各计10bp摩擦；12%保护止损按日内触价或开盘跳空成交；周线MA5拐头前周收盘跌破成本2%则下一交易日开盘离场；浮盈达到30%后改用15%周线收盘移动止盈。",
     "full": {
       "total_return_pct": 290.49,
-      "cagr_pct": 21.63,
+      "cagr_pct": 21.62,
       "max_drawdown_pct": 17.98,
       "win_rate_pct": 63.6,
       "trade_count": 11,
@@ -529,14 +529,14 @@
           "equity": 3.9049
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "equity": 3.9049
         }
       ]
     },
     "buy_hold": {
-      "total_return_pct": 33.0,
-      "cagr_pct": 4.18,
+      "total_return_pct": 33.37,
+      "cagr_pct": 4.22,
       "max_drawdown_pct": 62.66
     }
   },
@@ -1062,14 +1062,14 @@
       "ma20": 1474.51
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "open": 1354.92,
       "high": 1373.23,
       "low": 1316.9,
-      "close": 1340.12,
-      "ma5": null,
-      "ma10": null,
-      "ma20": null
+      "close": 1343.9,
+      "ma5": 1326.06,
+      "ma10": 1302.82,
+      "ma20": 1459.9
     }
   ],
   "sources": [
