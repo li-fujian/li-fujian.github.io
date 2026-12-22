@@ -7,9 +7,9 @@
     "adjustment": "none",
     "price_basis": "不复权",
     "volume_unit": "股",
-    "generated_at": "2026-12-22T03:21:34.236109+08:00",
-    "as_of": "2026-12-21",
-    "expected_session": "2026-12-21",
+    "generated_at": "2026-12-23T01:07:27.574713+08:00",
+    "as_of": "2026-12-22",
+    "expected_session": "2026-12-22",
     "confirmed_week": "2026-12-18",
     "latest_week_complete": false,
     "weekly_rows": 432,
@@ -17,16 +17,16 @@
     "note": "以 2026-12-18 已收官周为准。当周K线尚未收官，仅作图展示，不参与周线判断。"
   },
   "quote": {
-    "date": "2026-12-21",
-    "open": 67.35,
-    "close": 69.25,
-    "high": 70.2,
-    "low": 67.35,
-    "volume": 28004514.0,
-    "previous_close": 67.35,
-    "change": 1.9,
-    "change_pct": 2.8211,
-    "source_timestamp": "2026/12/21 16:08:10"
+    "date": "2026-12-22",
+    "open": 68.8,
+    "close": 68.35,
+    "high": 69.3,
+    "low": 68.05,
+    "volume": 18854045.0,
+    "previous_close": 69.25,
+    "change": -0.9,
+    "change_pct": -1.2996,
+    "source_timestamp": "2026/12/22 16:08:12"
   },
   "technical": {
     "weekly": {
@@ -865,12 +865,12 @@
         "volume": 152013376.0
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "open": 67.35,
-        "close": 69.25,
+        "close": 68.35,
         "high": 70.2,
         "low": 67.35,
-        "volume": 28004514.0
+        "volume": 46858559.0
       }
     ],
     "indicators": {
@@ -974,7 +974,7 @@
         69.7,
         68.0,
         67.51,
-        68.06
+        67.88
       ],
       "ma10": [
         154.68,
@@ -1076,7 +1076,7 @@
         70.915,
         71.085,
         70.67,
-        70.025
+        69.935
       ],
       "ma20": [
         167.04,
@@ -1178,7 +1178,7 @@
         76.5975,
         75.8575,
         74.6,
-        73.4525
+        73.4075
       ],
       "ma30": [
         149.12,
@@ -1280,7 +1280,7 @@
         76.576667,
         76.216667,
         75.75,
-        75.61
+        75.58
       ],
       "ma60": [
         121.820833,
@@ -1382,7 +1382,7 @@
         84.284167,
         83.9075,
         83.353333,
-        82.8075
+        82.7925
       ],
       "dif": [
         4.071324,
@@ -1484,7 +1484,7 @@
         -4.269362,
         -3.91523,
         -3.956121,
-        -3.791507
+        -3.863301
       ],
       "dea": [
         9.044725,
@@ -1586,7 +1586,7 @@
         -3.559586,
         -3.630715,
         -3.695796,
-        -3.714938
+        -3.729297
       ],
       "hist": [
         -9.946802,
@@ -1688,7 +1688,7 @@
         -1.419552,
         -0.56903,
         -0.520649,
-        -0.153137
+        -0.268009
       ]
     }
   },
@@ -1784,22 +1784,22 @@
       {
         "name": "tencent_day.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,day,,,640,",
-        "sha256": "c3d20e31fa2e7e6e1c279082281d1de6516ea754b54b3fe68f723e75add3d89f"
+        "sha256": "7efd441e32953082ee9a0757097f2a584591b5824bf365adc2e4aeadcdd71b72"
       },
       {
         "name": "tencent_week.json",
         "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03690,week,,,800,",
-        "sha256": "79a27420c0d946a5623791bfd3e82e2b88648dd5bc65f189fe5c2d6b22ffb143"
+        "sha256": "d9dcfba017403d7939216064f95429cef743c059d3154a4ca257b4f093e7b52f"
       },
       {
         "name": "tencent_quote.txt",
         "url": "https://qt.gtimg.cn/q=hk03690",
-        "sha256": "cc653effcffa5e1509411ab958633611a6f0b093721c6ba015cd58cdbba3b06d"
+        "sha256": "6aab0c32dd59ba07bd85346e56d9406fae0873e913ef9f50a46d85a53352b1ad"
       },
       {
         "name": "sina_quote.txt",
         "url": "https://hq.sinajs.cn/list=rt_hk03690",
-        "sha256": "a1044b32b058d3f4f4dafd94ea6c05aaed4d06de41bf37c9e281e8dd0961ae12"
+        "sha256": "23cea4a1186f1ba2328ccf2d2b10e20850039fee935c1a5a126d875d8826defb"
       }
     ],
     "limitations": [
