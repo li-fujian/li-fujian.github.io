@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "kc50-weekly-v1.3",
-    "generated_at": "2026-12-30T17:36:28+00:00",
-    "data_as_of": "2026-12-30",
+    "generated_at": "2026-12-31T16:43:29+00:00",
+    "data_as_of": "2026-12-31",
     "last_completed_week": "2026-12-25",
     "current_week_is_partial": true,
     "index_refreshed": true,
@@ -12,7 +12,7 @@
   "instrument": {
     "index_name": "上证科创板50成份指数",
     "index_code": "000688",
-    "index_latest_close": 1217.91
+    "index_latest_close": 1238.45
   },
   "signal": {
     "state": "WAIT",
@@ -48,8 +48,8 @@
     "runner_exit_level": null,
     "model_position": null,
     "planned_stop_index": 1086.47,
-    "actions_this_year": 5,
-    "actions_remaining": 1
+    "actions_this_year": 0,
+    "actions_remaining": 6
   },
   "strategy": {
     "name": "三周深潜 · 大行情模式",
@@ -63,11 +63,11 @@
     "max_annual_actions": 6
   },
   "backtest": {
-    "period": "2020-01-01 ~ 2026-12-30",
+    "period": "2020-01-01 ~ 2026-12-31",
     "method": "完整周收盘产生信号、下一交易日开盘成交；双边各计10bp摩擦；12%保护止损按日内触价或开盘跳空成交；周线MA5拐头前周收盘跌破成本2%则下一交易日开盘离场；浮盈达到30%后改用15%周线收盘移动止盈。",
     "full": {
       "total_return_pct": 290.49,
-      "cagr_pct": 21.51,
+      "cagr_pct": 21.5,
       "max_drawdown_pct": 17.98,
       "win_rate_pct": 63.6,
       "trade_count": 11,
@@ -529,28 +529,18 @@
           "equity": 3.9049
         },
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "equity": 3.9049
         }
       ]
     },
     "buy_hold": {
-      "total_return_pct": 20.87,
-      "cagr_pct": 2.75,
+      "total_return_pct": 22.91,
+      "cagr_pct": 2.99,
       "max_drawdown_pct": 62.66
     }
   },
   "recent_weekly": [
-    {
-      "date": "2025-12-26",
-      "open": 1314.07,
-      "high": 1356.6,
-      "low": 1314.07,
-      "close": 1345.83,
-      "ma5": 1331.31,
-      "ma10": 1359.71,
-      "ma20": 1350.93
-    },
     {
       "date": "2025-12-31",
       "open": 1345.98,
@@ -1062,11 +1052,11 @@
       "ma20": 1434.43
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "open": 1223.91,
-      "high": 1239.21,
+      "high": 1242.54,
       "low": 1194.33,
-      "close": 1217.91,
+      "close": 1238.45,
       "ma5": null,
       "ma10": null,
       "ma20": null
